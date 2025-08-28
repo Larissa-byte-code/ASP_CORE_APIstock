@@ -1,0 +1,6 @@
+@StockManagAPI_HostAddress = http://localhost:5072
+
+GET {{StockManagAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
