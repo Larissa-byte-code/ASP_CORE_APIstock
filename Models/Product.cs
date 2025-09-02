@@ -10,7 +10,7 @@ namespace StockManagAPI.Models
     public string SKU { get; set; } = string.Empty;
     public string Description { get; set; } = string.Empty;
     public int QuantityInStock { get; set; }
-    public decimal UnitPrice { get; set; }
+    public double UnitPrice { get; set; }
     public int CategoryId { get; set; }
 }
 
